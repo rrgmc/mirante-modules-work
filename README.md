@@ -1,5 +1,8 @@
 # Mirante work modules
 
+> [!WARNING]
+> **Mirante is deprecated in favour of [Mirante Pages](https://github.com/rrgmc/mirantepages).** Mirante became too complex and hard to use, and Mirante Pages is a much simpler app. This repository is no longer maintained.
+
 The first-party modules of [Mirante](https://github.com/rrgmc/mirante), a personal desktop dashboard, for work: servers, issues and sessions. Each folder holds one module, with its own README. The other first-party modules are in [`mirante-modules`](https://github.com/rrgmc/mirante-modules).
 
 This repository is part of the trial of custom builds. The core and the design documents are in [`mirante-core`](https://github.com/rrgmc/mirante-core).
